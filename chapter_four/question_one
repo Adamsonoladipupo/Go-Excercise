@@ -1,0 +1,5 @@
+What are two ways to create a new variable?
+
+In Go, a variable can be created eitehr by:
+    1. using the var keyword
+    2. using := 
